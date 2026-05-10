@@ -1,0 +1,7 @@
+/*
+Añade este bloque dentro del array de config/services.php:
+
+'reviews' => [
+    'url' => env('REVIEWS_SERVICE_URL', 'http://localhost:8081'),
+],
+*/
